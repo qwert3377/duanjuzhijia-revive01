@@ -1,0 +1,13 @@
+{
+  "force": false,
+  "minVersion": "",
+  "notice": "",
+  "closed": false,
+  "closedMessage": "",
+  "announcement": {
+    "enabled": false,
+    "popup": false,
+    "title": "",
+    "body": ""
+  }
+}
