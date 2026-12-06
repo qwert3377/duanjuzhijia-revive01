@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "updated": "2026-12-06T00:00:00Z",
+  "sources": [
+    {
+      "id": "hongguo-real",
+      "name": "红果官方",
+      "enabled": true,
+      "kind": "builtin",
+      "blocked": false,
+      "warning": ""
+    },
+    {
+      "id": "huangguo-hot",
+      "name": "黄果热门",
+      "enabled": true,
+      "kind": "native",
+      "baseURL": "https://huangguoai.com",
+      "apiBase": "https://huangguoai.com",
+      "blocked": false,
+      "warning": "",
+      "mirrors": [
+        "https://thu.ediayikma.cc",
+        "https://ttvoij.ediayikma.cc",
+        "https://thu.agdkczeyx.cc"
+      ]
+    },
+    {
+      "id": "hot-ai-drama",
+      "name": "AI短剧",
+      "enabled": true,
+      "kind": "native",
+      "baseURL": "https://huangguoai.com",
+      "apiBase": "https://huangguoai.com",
+      "blocked": false,
+      "warning": "",
+      "mirrors": [
+        "https://thu.ediayikma.cc",
+        "https://ttvoij.ediayikma.cc"
+      ]
+    },
+    {
+      "id": "huangdou-all",
+      "name": "黄豆全量",
+      "enabled": true,
+      "kind": "native",
+      "baseURL": "https://huangguoai.com",
+      "apiBase": "https://huangguoai.com",
+      "blocked": false,
+      "warning": "",
+      "mirrors": [
+        "https://thu.ediayikma.cc"
+      ]
+    }
+  ]
+}
