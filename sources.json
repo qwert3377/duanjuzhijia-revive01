@@ -1,23 +1,28 @@
 {
-  "version": 1,
-  "updated": "2026-12-06T10:00:00Z",
+  "version": 2,
+  "updated": "2026-12-06T10:30:00Z",
   "sources": [
     {
-      "id": "hongguo-real",
+      "sourceId": "hongguo-real",
       "name": "红果官方",
       "kind": "builtin",
       "enabled": true,
+      "selected": true,
       "blocked": false,
       "warning": "",
-      "mirrors": []
+      "isOnline": true,
+      "protocol": "app"
     },
     {
-      "id": "huangguo-hot",
+      "sourceId": "huangguo-hot",
       "name": "黄果热门",
       "kind": "native",
       "enabled": true,
+      "selected": false,
       "blocked": false,
       "warning": "",
+      "isOnline": true,
+      "protocol": "http",
       "baseUrl": "https://huangguoai.com",
       "sourceUrl": "https://huangguoai.com",
       "hostSuffixes": ["huangguoai.com", "ediayikma.cc", "agdkczeyx.cc"],
@@ -28,12 +33,15 @@
       ]
     },
     {
-      "id": "hot-ai-drama",
+      "sourceId": "hot-ai-drama",
       "name": "AI短剧",
       "kind": "native",
       "enabled": true,
+      "selected": false,
       "blocked": false,
       "warning": "",
+      "isOnline": true,
+      "protocol": "http",
       "baseUrl": "https://huangguoai.com",
       "sourceUrl": "https://huangguoai.com",
       "hostSuffixes": ["huangguoai.com", "ediayikma.cc"],
@@ -43,12 +51,15 @@
       ]
     },
     {
-      "id": "huangdou-all",
+      "sourceId": "huangdou-all",
       "name": "黄豆全量",
       "kind": "native",
       "enabled": true,
+      "selected": false,
       "blocked": false,
       "warning": "",
+      "isOnline": true,
+      "protocol": "http",
       "baseUrl": "https://huangguoai.com",
       "sourceUrl": "https://huangguoai.com",
       "hostSuffixes": ["huangguoai.com", "ediayikma.cc"],
