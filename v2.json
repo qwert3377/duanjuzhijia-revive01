@@ -1,12 +1,9 @@
 {
-  "version": "4.6.115+294",
-  "versionName": "4.6.115",
+  "version": "4.6.115",
   "build": 294,
-  "versionCode": 40615,
-  "minVersion": "",
-  "force": false,
-  "publishedAt": "2026-12-06T00:00:00Z",
-  "notes": "",
+  "minVersion": "4.6.0",
+  "publishedAt": "2026-12-06T10:30:00Z",
   "releaseUrl": "",
+  "notes": "",
   "assets": []
 }
