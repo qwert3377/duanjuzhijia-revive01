@@ -1,24 +1,26 @@
 {
   "version": 1,
-  "updated": "2026-12-06T00:00:00Z",
+  "updated": "2026-12-06T10:00:00Z",
   "sources": [
     {
       "id": "hongguo-real",
       "name": "红果官方",
-      "enabled": true,
       "kind": "builtin",
+      "enabled": true,
       "blocked": false,
-      "warning": ""
+      "warning": "",
+      "mirrors": []
     },
     {
       "id": "huangguo-hot",
       "name": "黄果热门",
-      "enabled": true,
       "kind": "native",
-      "baseURL": "https://huangguoai.com",
-      "apiBase": "https://huangguoai.com",
+      "enabled": true,
       "blocked": false,
       "warning": "",
+      "baseUrl": "https://huangguoai.com",
+      "sourceUrl": "https://huangguoai.com",
+      "hostSuffixes": ["huangguoai.com", "ediayikma.cc", "agdkczeyx.cc"],
       "mirrors": [
         "https://thu.ediayikma.cc",
         "https://ttvoij.ediayikma.cc",
@@ -28,12 +30,13 @@
     {
       "id": "hot-ai-drama",
       "name": "AI短剧",
-      "enabled": true,
       "kind": "native",
-      "baseURL": "https://huangguoai.com",
-      "apiBase": "https://huangguoai.com",
+      "enabled": true,
       "blocked": false,
       "warning": "",
+      "baseUrl": "https://huangguoai.com",
+      "sourceUrl": "https://huangguoai.com",
+      "hostSuffixes": ["huangguoai.com", "ediayikma.cc"],
       "mirrors": [
         "https://thu.ediayikma.cc",
         "https://ttvoij.ediayikma.cc"
@@ -42,12 +45,13 @@
     {
       "id": "huangdou-all",
       "name": "黄豆全量",
-      "enabled": true,
       "kind": "native",
-      "baseURL": "https://huangguoai.com",
-      "apiBase": "https://huangguoai.com",
+      "enabled": true,
       "blocked": false,
       "warning": "",
+      "baseUrl": "https://huangguoai.com",
+      "sourceUrl": "https://huangguoai.com",
+      "hostSuffixes": ["huangguoai.com", "ediayikma.cc"],
       "mirrors": [
         "https://thu.ediayikma.cc"
       ]
